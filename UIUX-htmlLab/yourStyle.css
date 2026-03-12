@@ -1,0 +1,37 @@
+body
+{
+	margin: 0px;
+	background-color: 61A0C2;
+}
+
+nav.navigationBar ul
+{
+	list-style-type: none;
+	background-color: 0D3347;
+	padding: 0px;
+	margin: 0px;
+	overflow: hidden;
+}
+
+nav.navigationBar li
+{
+	float: left;
+}
+
+nav.navigationBar a
+{
+	text-decoration: none;
+	color: white;
+	padding: 15px;
+	display: block;
+}
+
+nav.navigationBar a:hover
+{
+	background-color: 06202E;
+}
+
+span.headerHightlight
+{
+background-color: lightyellow;
+}
